@@ -1,3 +1,4 @@
+These are planned enhancements to the User Board feature:
 * extract into its own special page integrated with user page as a new link tab ie similar to Fandom's messagewall
 ** add proper pagination [configuration variable for # of messages per page]
 * add in total message counter
