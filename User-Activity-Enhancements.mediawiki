@@ -3,6 +3,6 @@ These are planned enhancements to the User Activity feature:
 ** Attach as additional link to user page header
 * Use SP as a reference to build from scratch
 ** Remove reliance on user_relationship sql table
-* Reverse-chronological order timeline that loads last 40 actions
+* Reverse-chronological order timeline that loads last number of actions [configuration variable]
 ** Create a mix of actions actions: forum thread creation, forum thread reply, sent message, file upload, protect [lock icon], unprotect [unlock icon], delete [red cross], block user [ban hammer], unblock user [dove with olive branch], add friend, awarded a token, liked/disliked forum thread or reply
 *** Pull data from: userboard, wikiforum, recentchanges [edits, file uploads], logs [protect/unprotect, block/unblock, delete/undelete]
