@@ -1,10 +1,9 @@
 These are planned enhancements to the User Board feature:
-* extract into its own special page integrated with user page as a new link tab ie similar to Fandom's messagewall
-** add proper pagination [configuration variable for # of messages per page]
+* add proper pagination [configuration variable for # of messages per page]
 * add in total message counter
 * add in thread subject
 * award a token
-* add in lock for bot accounts
+* add in lock for bot accounts [mod]
 * allow users to edit their own messages
 * delete own thread reply
 ** delete their own entire thread and all replies
